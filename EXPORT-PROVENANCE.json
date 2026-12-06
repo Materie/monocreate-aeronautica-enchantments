@@ -1,0 +1,28 @@
+{
+  "authorship": "Portable packaging/docs/tests locally authored with AI assistance, 2026-11-24; local LICENSE scope.",
+  "baseline_artifact": "monocreate-enchantments-1.0.1.jar",
+  "baseline_sha256": "4d7a7f92dd3de7cf2961d4050f8ed5973c03cb21a31a66e3b9589b83a5a3bf67",
+  "scope": "Existing production Java and nonclass runtime payload unchanged. Generated local outputs are now editable preferred source. Existing notices retain their scoped grants.",
+  "upstream_resources": "No newly copied upstream resource bodies.",
+  "baseline_entry_sha256": {
+    "META-INF/MANIFEST.MF": "172b7aa6ab69ed805e5a9b5bbdbc6e770091086734509d44117852fc10592f6b",
+    "META-INF/LICENSE": "399926e4ac645acfb198c0a4c3aac55879f039da84b1ebf499cb788eea036da0",
+    "META-INF/PROVENANCE.md": "5ccae8012549539db38f5242f9bc990507c8d230b08664694bc930f8a1fdd64d",
+    "local/monocreate/enchantments/mixin/BetterCombatSoundMixin.class": "955808a8f3e2ed3e8a6bcc1dd70d9d646fed7aa849b6f09c2cd78ef998bdc424",
+    "local/monocreate/enchantments/mixin/CardboardSwordMixin.class": "334ae6f178ccb6ec20aff95ff58089828b3b03766ca1d517b48865452b05b888",
+    "local/monocreate/enchantments/Silence.class": "1e484dde8559822200667cd2fccb10fd7bc83616cbe9298a49486aafe1b57320",
+    "local/monocreate/enchantments/Silence$1.class": "a3af9e05375706afbb586c1b08ebc614fb63a8a90e204c1f778f911f09ffaee7",
+    "local/monocreate/enchantments/SilencePolicy.class": "f9d51bd5575629c441afa92444f69da3c27b177e06e6e669bf3e14734cbd4d3e",
+    "local/monocreate/enchantments/SilencePolicy$SoundKind.class": "6447ce7157130787c67befc4223d08cc8f9dc9709e6ee27b7e3598d3fd96266f",
+    "assets/monocreate_enchantments/lang/en_us.json": "6085173e3ac3d9a254ab7570f0c3d215865c1f0e3d60791aac78aa0a6959b689",
+    "data/minecraft/tags/enchantment/in_enchanting_table.json": "9e99baa1cdb5fe72a6e4f3475073d5eb5b2868e9280532e3f04b183a985e1b6b",
+    "data/minecraft/tags/enchantment/on_random_loot.json": "9e99baa1cdb5fe72a6e4f3475073d5eb5b2868e9280532e3f04b183a985e1b6b",
+    "data/minecraft/tags/enchantment/tradeable.json": "9e99baa1cdb5fe72a6e4f3475073d5eb5b2868e9280532e3f04b183a985e1b6b",
+    "data/monocreate_enchantments/enchantment/silence.json": "9c3273ddd1f4edb3b23f851e761338c1b9d9e4fecefe5d4a3cfa7d9a18772330",
+    "data/monocreate_enchantments/tags/item/silence_equipment.json": "60a8760468c4d3561419c16b727705bfa2a77e5733e45c1a823c234a461ca9ef",
+    "data/monocreate_enchantments/tags/item/silence_melee.json": "81db9463791de2bb4082a0d4e20d4a6354718bec1183b821c93c0f3cbf0ea53d",
+    "data/monocreate_enchantments/tags/item/silence_ranged.json": "8f7d4a178e06b1f03aa01a465f047d1566d24d77a609c48dba343f51ac04881a",
+    "META-INF/neoforge.mods.toml": "056af65045ce850e57856e06b832e989a0eb039de6342252b75cdab9a21fde34",
+    "monocreate_enchantments.mixins.json": "ad8db07bd52a534c274ef9d620eb89c06b765eb9f545eb9bc8430fd27cdd1b48"
+  }
+}

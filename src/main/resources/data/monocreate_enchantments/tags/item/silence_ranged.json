@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:bow",
+    {"id": "supplementaries:slingshot", "required": false},
+    {"id": "tide:starlight_bow", "required": false}
+  ],
+  "remove": ["create:potato_cannon"]
+}

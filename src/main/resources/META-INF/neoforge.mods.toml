@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="monocreate_enchantments"
+version="1.0.1"
+displayName="MonoCreate Aeronautica Enchantments"
+description='''Small, equipment-specific enchantments. V1 adds Silence.'''
+
+[[mixins]]
+config="monocreate_enchantments.mixins.json"
+
+[[dependencies.monocreate_enchantments]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.monocreate_enchantments]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

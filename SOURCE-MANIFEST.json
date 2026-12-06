@@ -1,0 +1,118 @@
+{
+  "contracts": {},
+  "java_files": [
+    "src/main/java/local/monocreate/enchantments/Silence.java",
+    "src/main/java/local/monocreate/enchantments/SilencePolicy.java",
+    "src/main/java/local/monocreate/enchantments/mixin/BetterCombatSoundMixin.java",
+    "src/main/java/local/monocreate/enchantments/mixin/CardboardSwordMixin.java"
+  ],
+  "java_tests": [
+    {
+      "args": [],
+      "main": "SilencePolicyTest",
+      "sources": [
+        "tests/SilencePolicyTest.java"
+      ]
+    }
+  ],
+  "name": "monocreate-aeronautica-enchantments-1.0.1",
+  "resources": [
+    {
+      "archive": "META-INF/MANIFEST.MF",
+      "sha256": "172b7aa6ab69ed805e5a9b5bbdbc6e770091086734509d44117852fc10592f6b",
+      "source": "src/main/resources/META-INF/MANIFEST.MF"
+    },
+    {
+      "archive": "META-INF/LICENSE",
+      "sha256": "399926e4ac645acfb198c0a4c3aac55879f039da84b1ebf499cb788eea036da0",
+      "source": "LICENSE"
+    },
+    {
+      "archive": "META-INF/PROVENANCE.md",
+      "sha256": "5ccae8012549539db38f5242f9bc990507c8d230b08664694bc930f8a1fdd64d",
+      "source": "PROVENANCE.md"
+    },
+    {
+      "archive": "assets/monocreate_enchantments/lang/en_us.json",
+      "sha256": "6085173e3ac3d9a254ab7570f0c3d215865c1f0e3d60791aac78aa0a6959b689",
+      "source": "src/main/resources/assets/monocreate_enchantments/lang/en_us.json"
+    },
+    {
+      "archive": "data/minecraft/tags/enchantment/in_enchanting_table.json",
+      "sha256": "9e99baa1cdb5fe72a6e4f3475073d5eb5b2868e9280532e3f04b183a985e1b6b",
+      "source": "src/main/resources/data/minecraft/tags/enchantment/in_enchanting_table.json"
+    },
+    {
+      "archive": "data/minecraft/tags/enchantment/on_random_loot.json",
+      "sha256": "9e99baa1cdb5fe72a6e4f3475073d5eb5b2868e9280532e3f04b183a985e1b6b",
+      "source": "src/main/resources/data/minecraft/tags/enchantment/on_random_loot.json"
+    },
+    {
+      "archive": "data/minecraft/tags/enchantment/tradeable.json",
+      "sha256": "9e99baa1cdb5fe72a6e4f3475073d5eb5b2868e9280532e3f04b183a985e1b6b",
+      "source": "src/main/resources/data/minecraft/tags/enchantment/tradeable.json"
+    },
+    {
+      "archive": "data/monocreate_enchantments/enchantment/silence.json",
+      "sha256": "9c3273ddd1f4edb3b23f851e761338c1b9d9e4fecefe5d4a3cfa7d9a18772330",
+      "source": "src/main/resources/data/monocreate_enchantments/enchantment/silence.json"
+    },
+    {
+      "archive": "data/monocreate_enchantments/tags/item/silence_equipment.json",
+      "sha256": "60a8760468c4d3561419c16b727705bfa2a77e5733e45c1a823c234a461ca9ef",
+      "source": "src/main/resources/data/monocreate_enchantments/tags/item/silence_equipment.json"
+    },
+    {
+      "archive": "data/monocreate_enchantments/tags/item/silence_melee.json",
+      "sha256": "81db9463791de2bb4082a0d4e20d4a6354718bec1183b821c93c0f3cbf0ea53d",
+      "source": "src/main/resources/data/monocreate_enchantments/tags/item/silence_melee.json"
+    },
+    {
+      "archive": "data/monocreate_enchantments/tags/item/silence_ranged.json",
+      "sha256": "8f7d4a178e06b1f03aa01a465f047d1566d24d77a609c48dba343f51ac04881a",
+      "source": "src/main/resources/data/monocreate_enchantments/tags/item/silence_ranged.json"
+    },
+    {
+      "archive": "META-INF/neoforge.mods.toml",
+      "sha256": "f93eddc78887f8f9b649db98534b453b6de0417c403d1a2febcab06a985c7de4",
+      "source": "src/main/resources/META-INF/neoforge.mods.toml"
+    },
+    {
+      "archive": "monocreate_enchantments.mixins.json",
+      "sha256": "ad8db07bd52a534c274ef9d620eb89c06b765eb9f545eb9bc8430fd27cdd1b48",
+      "source": "src/main/resources/monocreate_enchantments.mixins.json"
+    },
+    {
+      "archive": "META-INF/PACKAGING-PROVENANCE.json",
+      "sha256": "fe7cdc0b1dfc7b7fd170a5b43a4675df9d47cdd684879f77edd1738a046029f1",
+      "source": "PACKAGING-PROVENANCE.json"
+    }
+  ],
+  "source_files": [
+    "BUILD-DEPENDENCIES.json",
+    "EXPORT-PROVENANCE.json",
+    "LICENSE",
+    "PROVENANCE.md",
+    "README.md",
+    "SOURCE-MANIFEST.json",
+    "build.py",
+    "src/main/java/local/monocreate/enchantments/Silence.java",
+    "src/main/java/local/monocreate/enchantments/SilencePolicy.java",
+    "src/main/java/local/monocreate/enchantments/mixin/BetterCombatSoundMixin.java",
+    "src/main/java/local/monocreate/enchantments/mixin/CardboardSwordMixin.java",
+    "src/main/resources/META-INF/MANIFEST.MF",
+    "src/main/resources/META-INF/neoforge.mods.toml",
+    "src/main/resources/assets/monocreate_enchantments/lang/en_us.json",
+    "src/main/resources/data/minecraft/tags/enchantment/in_enchanting_table.json",
+    "src/main/resources/data/minecraft/tags/enchantment/on_random_loot.json",
+    "src/main/resources/data/minecraft/tags/enchantment/tradeable.json",
+    "src/main/resources/data/monocreate_enchantments/enchantment/silence.json",
+    "src/main/resources/data/monocreate_enchantments/tags/item/silence_equipment.json",
+    "src/main/resources/data/monocreate_enchantments/tags/item/silence_melee.json",
+    "src/main/resources/data/monocreate_enchantments/tags/item/silence_ranged.json",
+    "src/main/resources/monocreate_enchantments.mixins.json",
+    "test_portable.py",
+    "tests/SilencePolicyTest.java",
+    "PACKAGING-PROVENANCE.json"
+  ]
+}

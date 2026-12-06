@@ -1,0 +1,15 @@
+{
+  "authorship": "Original local Materie packaging/text with AI assistance",
+  "canonical_stem": "monocreate-aeronautica-enchantments-1.0.1",
+  "canonical_title": "MonoCreate Aeronautica Enchantments",
+  "date": "2026-11-30",
+  "installed": false,
+  "license_scope": "Existing local LICENSE scope; retained file-specific upstream notices control",
+  "parent_archives": {
+    "monocreate-enchantments-1.0.1-source.zip": "500c147f6e91d69d615175251ce801ce1dd485e80e4bf4a3ac3876bf18ba6df4",
+    "monocreate-enchantments-1.0.1.jar": "4974a3672cc99f556afbea98a5191883075db87140be65b1c11634fae0316248"
+  },
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES",
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+}

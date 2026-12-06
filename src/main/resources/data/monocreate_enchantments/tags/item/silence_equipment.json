@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:leather_helmet", "minecraft:leather_chestplate",
+    "minecraft:leather_leggings", "minecraft:leather_boots",
+    "#monocreate_enchantments:silence_melee",
+    "#monocreate_enchantments:silence_ranged"
+  ],
+  "remove": ["create:potato_cannon"]
+}

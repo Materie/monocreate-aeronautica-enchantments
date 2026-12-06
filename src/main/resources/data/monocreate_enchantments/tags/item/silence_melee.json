@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:wooden_sword",
+    {"id": "moredelight:wooden_knife", "required": false},
+    {"id": "create:cardboard_sword", "required": false},
+    {"id": "ends_delight:dragon_tooth_knife", "required": false},
+    {"id": "ends_delight:dragon_egg_shell_knife", "required": false},
+    {"id": "tide:sailfish", "required": false},
+    {"id": "tide:swordfish", "required": false},
+    {"id": "tide:blazing_swordfish", "required": false}
+  ]
+}
